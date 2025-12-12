@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>exporto</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="nav">
+        <img src="image/logo.png" alt="logo" />
+        <ul class="main-nav">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#product">product</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <!-- HERO TEXT SECTION -->
+      <div class="hero-text" id="home">
+        <h1>Exporto</h1>
+        <p>
+          Your trusted global export partner delivering quality goods worldwide
+          with reliability and excellence.
+        </p>
+      </div>
+    </header>
+    <!-- ABOUT US SECTION -->
+    <section class="about-section" id="about">
+      <div class="about-container">
+        <h2>About us</h2>
+        <p>
+          At <strong>Exporto</strong>, we specialize in delivering high-quality
+          products to global markets with unmatched reliability and
+          professionalism. With strong supplier networks and efficient
+          logistics, we ensure that our customers receive the finest goods on
+          time, every time.
+        </p>
+        <!-- <br> -->
+        <p>
+          Our mission is to simplify international trade by providing
+          transparent processes, competitive pricing, and exceptional customer
+          service. Whether you are a small business or a global enterprise,
+          Exporto is your trusted partner for seamless export solutions.
+        </p>
+        <ul class="about-list">
+          <li>✔ Reliable global shipping</li>
+          <li>✔ High-quality, certified products</li>
+          <li>✔ Professional customer support</li>
+          <li>✔ Fast & secure delivery process</li>
+        </ul>
+      </div>
+    </section>
+    <!-- SECTION PRODUCT -->
+    <section class="section-product" id="product">
+      <h2 class="product-title">Our Export Products</h2>
+       <!-- SEARCH BAR -->
+  <input type="text" id="productSearch" placeholder="Search products..." class="product-search">
+      <div class="product-container">
+           <!-- Product 1 -->
+    <div class="product-card">
+      <img src="image/fruits.jpg" alt="Dried Fruit Pack" />
+      <h3>Dried Fruits & Nuts</h3>
+      <p>Premium almonds, raisins, cashews, and mixed dry fruits exported globally.</p>
+      <span>• High Nutritional Value</span>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+      <img src="image/snacks.jpg" alt="Snacks" />
+      <h3>Healthy Snacks</h3>
+      <p>Organic chips, energy bars, and roasted snacks for all age groups.</p>
+      <span>• 100% Fresh & Hygienic</span>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card">
+      <img src="image/juice.jpg" alt="Fruit Juices" />
+      <h3>Natural Fruit Juices</h3>
+      <p>Refreshing, preservative–free fruit juices packed with real flavors.</p>
+      <span>• No Added Sugars</span>
+    </div>
+
+    <!-- Product 4 -->
+    <div class="product-card">
+      <img src="image/kid-toy.jpg" alt="Toy Cars" />
+      <h3>Kids Toy Cars</h3>
+      <p>Durable toy cars with bright colors and smooth edges for safe play.</p>
+      <span>• Non-Toxic Material</span>
+    </div>
+
+    <!-- Product 5 -->
+    <div class="product-card">
+      <img src="image/soft-toys.jpg" alt="Soft Toys" />
+      <h3>Soft Plush Toys</h3>
+      <p>Cute, fluffy teddy bears and plush toys loved by children worldwide.</p>
+      <span>• Skin-Friendly Fabric</span>
+    </div>
+
+    <!-- Product 6 -->
+    <div class="product-card">
+      <img src="image/edu-toy.jpg" alt="Educational Toys" />
+      <h3>Educational Toys</h3>
+      <p>Puzzles, building blocks, and brain-development toys for kids.</p>
+      <span>• Enhances Creativity</span>
+    </div>
+          
+      </div>
+    </section>
+    <!--Contact -->
+ <section class="section-contact" id="contact">
+  <h2 class="contact-title">Contact / Inquiry Form</h2>
+
+  <form class="contact-form" id="inquiryForm">
+
+    <div class="form-group">
+      <label>Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+    </div>
+
+    <div class="form-group">
+      <label>Email</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+    </div>
+
+    <div class="form-group">
+      <label>Contact No.</label>
+      <input type="tel" id="contact" placeholder="Enter contact number" required>
+    </div>
+
+    <div class="form-group">
+      <label>Product Interested In</label>
+      <select id="product" required>
+        <option value="">Select a product</option>
+        <option value="Dried Fruits & Nuts">Dried Fruits & Nuts</option>
+        <option value="Healthy Snacks">Healthy Snacks</option>
+        <option value="Fruit Juices">Fruit Juices</option>
+        <option value="Kids Toy Cars">Kids Toy Cars</option>
+        <option value="Soft Plush Toys">Soft Plush Toys</option>
+        <option value="Educational Toys">Educational Toys</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label>Message</label>
+      <textarea id="message" rows="4" placeholder="Write your message here..." required></textarea>
+    </div>
+
+    <button type="submit" class="btn-submit">Submit Inquiry</button>
+  </form>
+
+  <p id="formResponse" class="form-response"></p>
+</section>
+<!-- footer -->
+ <footer class="footer">
+  
+  <div class="footer-container">
+
+    <!-- Company Info -->
+    <div class="footer-section">
+      <h3>Exporto</h3>
+      <p>Your trusted global export partner for food products and kids toys.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#product">Products</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-section">
+      <h4>Contact</h4>
+      <p>Email: support@exporto.com</p>
+      <p>Phone: +91 98765 43210</p>
+      <p>Location: Gujarat, India</p>
+    </div>
+
+    <!-- Social Media -->
+    <div class="footer-section">
+      <h4>Follow Us</h4>
+      <div class="social-icons">
+        <a href="#"><i class="fa-brands fa-instagram" style="color: #b9314c;"></i> Exporto</a>
+        <a href="#"><i class="fa-brands fa-facebook" style="color: #74C0FC;"></i></i> Exporto</a>
+
+
+        <!-- library -->
+        <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+        <script src="https://kit.fontawesome.com/911caa05e7.js" crossorigin="anonymous"></script>
+
+        <!-- Your JS file (must match the actual filename) -->
+        <script src="index.js"></script>
+  </body>
+</html>
