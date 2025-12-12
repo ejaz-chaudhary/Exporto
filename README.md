@@ -3,107 +3,81 @@
 A modern and responsive export business website built using HTML, CSS, and JavaScript.
 This project showcases Exporto, a fictional export brand delivering food products and kids’ toys globally.
 
-🔗 Live Demo (optional)
-
-Add your Netlify ->
+🔗 Live Demo  Netlify ->
 joyful-pasca-d642c1.netlify.app
 
-🏷️ Badges
-
-
-📚 Table of Contents
-
-Overview
-
-Features
-
-Technologies Used
-
-Folder Structure
-
-Screenshots
-
-How to Run
-
-Future Enhancements
-
-Author
-
-License
-
-📝 Overview
-
-Exporto is a simple and clean export website featuring:
-
-A stunning hero section with an animated GIF background
-
-About section describing the company
-
-Product catalog with food items and kids’ toys
-
-Live search filter for products
-
-Inquiry form with SweetAlert submission popup
-
-Fully responsive layout
-
-Perfect for college assignments, mini projects, or web development practice.
-
 🚀 Features
-🎥 Hero Section
+🔹 1. Hero Section
 
-Animated GIF as background
+Full-screen hero with animated GIF background
 
-Professional headline + description
+Company name + short tagline
 
-Smooth scroll navigation
+Smooth scrolling navigation
 
-🧾 About Section
+🔹 2. About Us Section
 
-Clean centered layout
+Clean, centered layout
 
-Highlights mission and export quality
+Highlights company mission and strengths
 
-🛒 Products Section
+🔹 3. Products Section
 
-6 products (Food + Kids Toys)
+Grid layout of 6 export products
+(Food items + Kids Toys)
 
-Image + title + description + special note
+Each product includes:
+Image + title + description + key detail
 
-Live search filter (JS)
+Live search filter to instantly find products
 
-Responsive product grid
-
-📬 Contact Form
+🔹 4. Contact / Inquiry Form
 
 Fields: Name, Email, Contact No., Product, Message
 
-SweetAlert success popup
+Submit confirmation using SweetAlert
 
-Clears form on submit
+Auto-clears form after submission
 
-📱 Responsive Design
+🔹 5. Footer Section
 
-Fully optimized for Desktop, Tablet, and Mobile
+Company info
 
-Uses media queries for adaptive layout
+Quick links
 
-⚡ Smooth User Experience
+Contact details
 
-Clean UI
+Social icons
 
-Simple animations
+🔹 6. Fully Responsive Design
 
-Consistent theme
+
+
+Built using media queries for:
+
+Desktop
+
+Tablet
+
+Mobile devices
+
+
 
 🛠️ Technologies Used
-Technology	Purpose
-HTML5	Structure
-CSS3	Styling, Grid, Flexbox, Media Queries
-JavaScript (ES6)	Search filter, form scripts
-SweetAlert	Beautiful success popups
-Google Fonts – Lato	Typography
-📁 Folder Structure
+
+HTML5
+
+CSS3 (Flexbox + Grid + Media Queries)
+
+JavaScript (ES6)
+
+SweetAlert for popup alerts
+
+Google Fonts (Lato)
+
+
+
+📁 Project Structure
 /project-folder
 │── index.html
 │── style.css
@@ -119,36 +93,11 @@ Google Fonts – Lato	Typography
 │     └── edu-toy.jpg
 └── README.md
 
-🖼️ Screenshots
 
-Add screenshots for hero, products, and contact form (optional).
 
-📌 Tip: Drag and drop your screenshots into the README on GitHub to auto-upload!
 
-⚙️ How to Run This Project
-1️⃣ Clone the repository
-git clone https://github.com/yourusername/exporto-website.git
-
-2️⃣ Open the folder
-cd exporto-website
-
-3️⃣ Run the project
-
-Simply open index.html in your browser.
-
-🔮 Future Enhancements
-
-Add EmailJS to send real messages
-
-Add admin dashboard to view inquiries
-
-Add dynamic product loading (JSON)
-
-Add hamburger menu for mobile
-
-Add animations (AOS / GSAP)
-
-👤 Author
+🙌 Author
 
 Ejaz Chaudhary
-Frontend Developer & Computer Engineering Student
+Exporto – Export Business Website
+
